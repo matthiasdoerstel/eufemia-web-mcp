@@ -20,6 +20,10 @@
     "value": "var(--font-family-default)"
   },
   {
+    "name": "--font-family-action",
+    "value": "inherit"
+  },
+  {
     "name": "--font-family-monospace",
     "value": "'DNBMono', 'Menlo', 'Consolas', 'Roboto Mono', 'Ubuntu Monospace',\n    'Noto Mono', 'Oxygen Mono', 'Liberation Mono', monospace"
   },

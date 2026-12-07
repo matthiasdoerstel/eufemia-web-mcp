@@ -40,6 +40,22 @@
     "value": "#ffdedb"
   },
   {
+    "name": "--dnb-blue-50",
+    "value": "#f2f2f5"
+  },
+  {
+    "name": "--dnb-blue-100",
+    "value": "#e1e9f9"
+  },
+  {
+    "name": "--dnb-blue-600",
+    "value": "#276ace"
+  },
+  {
+    "name": "--dnb-greyscale-0",
+    "value": "#fff"
+  },
+  {
     "name": "--carnegie-coldgreen-100",
     "value": "#ddf2ec"
   },
@@ -164,10 +180,6 @@
     "value": "#e1e9f9"
   },
   {
-    "name": "--carnegie-blue-600",
-    "value": "#276ace"
-  },
-  {
     "name": "--carnegie-blue-700",
     "value": "#1955a9"
   },
@@ -245,11 +257,11 @@
   },
   {
     "name": "--token-color-background-action-focus",
-    "value": "var(--carnegie-blue-600)"
+    "value": "var(--dnb-blue-600)"
   },
   {
     "name": "--token-color-background-action-focus-subtle",
-    "value": "var(--carnegie-blue-50)"
+    "value": "var(--dnb-blue-50)"
   },
   {
     "name": "--token-color-background-action-disabled",
@@ -397,7 +409,7 @@
   },
   {
     "name": "--token-color-text-action-focus",
-    "value": "var(--carnegie-blue-600)"
+    "value": "var(--dnb-blue-600)"
   },
   {
     "name": "--token-color-text-action-disabled",
@@ -509,7 +521,7 @@
   },
   {
     "name": "--token-color-icon-action-focus",
-    "value": "var(--carnegie-blue-600)"
+    "value": "var(--dnb-blue-600)"
   },
   {
     "name": "--token-color-icon-action-disabled",
@@ -645,19 +657,19 @@
   },
   {
     "name": "--token-color-stroke-action-focus",
-    "value": "var(--carnegie-blue-600)"
+    "value": "var(--dnb-blue-600)"
   },
   {
     "name": "--token-color-stroke-action-focus-ondark",
-    "value": "var(--carnegie-blue-100)"
+    "value": "var(--dnb-blue-100)"
   },
   {
     "name": "--token-color-stroke-action-focus-inverse",
-    "value": "var(--carnegie-blue-100)"
+    "value": "var(--dnb-blue-100)"
   },
   {
     "name": "--token-color-stroke-action-focus-subtle",
-    "value": "var(--carnegie-greyscale-0)"
+    "value": "var(--dnb-greyscale-0)"
   },
   {
     "name": "--token-color-stroke-action-disabled",
@@ -1000,16 +1012,24 @@
     "value": "var(\n    --carnegie-beige-700\n  )"
   },
   {
+    "name": "--token-color-component-switch-selected",
+    "value": "var(--carnegie-greyscale-1000)"
+  },
+  {
+    "name": "--token-color-component-switch-action-disabled-ondark",
+    "value": "var(\n    --carnegie-greyscale-800\n  )"
+  },
+  {
+    "name": "--token-color-component-switch-error-subtle",
+    "value": "var(--carnegie-red-50)"
+  },
+  {
     "name": "--token-color-component-tooltip-background-neutral",
     "value": "var(\n    --carnegie-greyscale-800\n  )"
   },
   {
     "name": "--token-color-component-dimmer-background",
     "value": "color-mix(\n    in srgb,\n    var(--carnegie-greyscale-1000) 30%,\n    transparent\n  )"
-  },
-  {
-    "name": "--token-color-component-switch-action-disabled-ondark",
-    "value": "var(\n    --carnegie-greyscale-800\n  )"
   },
   {
     "name": "--token-color-component-progressbar-neutral-onsubtle",
@@ -1738,6 +1758,10 @@
   {
     "name": "--font-family-heading",
     "value": "var(--font-family-default)"
+  },
+  {
+    "name": "--font-family-action",
+    "value": "inherit"
   },
   {
     "name": "--font-family-monospace",

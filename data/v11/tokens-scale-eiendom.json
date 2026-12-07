@@ -1024,16 +1024,24 @@
     "value": "color-mix(\n    in srgb,\n    var(--dnb-coldgreen-700) 40%,\n    transparent\n  )"
   },
   {
+    "name": "--token-color-component-switch-selected",
+    "value": "var(--dnb-coldgreen-800)"
+  },
+  {
+    "name": "--token-color-component-switch-action-disabled-ondark",
+    "value": "var(\n    --dnb-greyscale-800\n  )"
+  },
+  {
+    "name": "--token-color-component-switch-error-subtle",
+    "value": "var(--dnb-red-50)"
+  },
+  {
     "name": "--token-color-component-tooltip-background-neutral",
     "value": "var(\n    --dnb-greyscale-800\n  )"
   },
   {
     "name": "--token-color-component-dimmer-background",
     "value": "color-mix(\n    in srgb,\n    var(--dnb-greyscale-1000) 30%,\n    transparent\n  )"
-  },
-  {
-    "name": "--token-color-component-switch-action-disabled-ondark",
-    "value": "var(\n    --dnb-greyscale-800\n  )"
   },
   {
     "name": "--token-color-component-progressbar-neutral-onsubtle",
@@ -1778,6 +1786,10 @@
   {
     "name": "--font-family-heading",
     "value": "var(--font-family-default)"
+  },
+  {
+    "name": "--font-family-action",
+    "value": "inherit"
   },
   {
     "name": "--font-family-monospace",

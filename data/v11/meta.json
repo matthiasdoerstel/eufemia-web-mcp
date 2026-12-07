@@ -1,6 +1,6 @@
 {
-  "eufemiaVersion": "11.19.0",
-  "extractedAt": "2026-11-27T17:47:47.972Z",
+  "eufemiaVersion": "11.19.1",
+  "extractedAt": "2026-12-07T21:18:57.410Z",
   "themes": [
     "ui",
     "sbanken",
@@ -8,28 +8,28 @@
     "carnegie"
   ],
   "counts": {
-    "primitiveTokens": 110,
+    "primitiveTokens": 111,
     "icons": 300,
     "components": 0,
     "themes": {
       "ui": {
-        "scale": 547,
-        "semantic": 209,
-        "semanticDark": 209
+        "scale": 550,
+        "semantic": 211,
+        "semanticDark": 211
       },
       "sbanken": {
-        "scale": 636,
-        "semantic": 209,
-        "semanticDark": 209
+        "scale": 639,
+        "semantic": 211,
+        "semanticDark": 211
       },
       "eiendom": {
-        "scale": 557,
+        "scale": 560,
         "semantic": 0,
         "semanticDark": 0
       },
       "carnegie": {
-        "scale": 550,
-        "semantic": 212,
+        "scale": 556,
+        "semantic": 214,
         "semanticDark": 0
       }
     }

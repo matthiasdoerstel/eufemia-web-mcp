@@ -780,16 +780,24 @@
     "value": "color-mix(\n    in srgb,\n    var(--sbanken-green-300) 40%,\n    transparent\n  )"
   },
   {
+    "name": "--token-color-component-switch-selected",
+    "value": "var(--sbanken-green-100)"
+  },
+  {
+    "name": "--token-color-component-switch-action-disabled-ondark",
+    "value": "var(\n    --sbanken-purple-1000\n  )"
+  },
+  {
+    "name": "--token-color-component-switch-error-subtle",
+    "value": "var(\n    --sbanken-greyscale-950\n  )"
+  },
+  {
     "name": "--token-color-component-tooltip-background-neutral",
     "value": "var(\n    --sbanken-greyscale-100\n  )"
   },
   {
     "name": "--token-color-component-dimmer-background",
     "value": "color-mix(\n    in srgb,\n    var(--sbanken-greyscale-800) 60%,\n    transparent\n  )"
-  },
-  {
-    "name": "--token-color-component-switch-action-disabled-ondark",
-    "value": "var(\n    --sbanken-purple-1000\n  )"
   },
   {
     "name": "--token-color-component-progressbar-neutral-onsubtle",
